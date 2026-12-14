@@ -49,3 +49,4 @@ app.*.map.json
 firebase.json
 flutter_build.sh
 commands.txt
+flutter_build.sh
