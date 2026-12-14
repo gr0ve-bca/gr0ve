@@ -334,7 +334,7 @@ class _MiniLoginCardState extends State<MiniLoginCard> {
           fontWeight: FontWeight.w500,
           color: p.text,
         ),
-        decoration: _inputDec(p, 'name@bergen.org'),
+        decoration: _inputDec(p, 'johdoe30@bergen.org'),
         onSubmitted: (_) => _handleSendEmail(),
       ),
       if (_errorMessage != null) ...[

@@ -329,7 +329,7 @@ class _AuthScreenState extends State<AuthScreen> {
             color: p.text,
           ),
           decoration: InputDecoration(
-            hintText: 'name@bergen.org',
+            hintText: 'johdoe30@bergen.org',
             hintStyle: GoogleFonts.inter(color: p.sub),
             filled: true,
             fillColor: p.surface,

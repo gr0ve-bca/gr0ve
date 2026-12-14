@@ -2,7 +2,10 @@ import 'package:f0rest/f0rest.dart';
 import 'package:gr0ve/services/auth_service.dart';
 import 'package:http/http.dart' as http;
 
-const _proxy = String.fromEnvironment('PROXY');
+const _proxy = String.fromEnvironment(
+  'PROXY',
+  defaultValue: 'https://gr0ve-proxy.arjyuvaraj.workers.dev',
+);
 const _scheduleUrl = String.fromEnvironment('SCHEDULE_URL');
 
 class DataService {
